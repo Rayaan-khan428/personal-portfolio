@@ -12,7 +12,7 @@ export default function Hero() {
             </h1>
             <div className="mt-4 bg-black p-2 border-4 border-black neo-shadow inline-block rounded-lg">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold uppercase tracking-tight text-white">
-                Software
+                Software Engineer
               </h2>
             </div>
             <p className="mt-8 text-lg md:text-xl max-w-2xl font-medium">

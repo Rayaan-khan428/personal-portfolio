@@ -5,9 +5,6 @@ export default function Footer() {
         <p className="font-medium">
           Designed & Built by Rayaan Khan
         </p>
-        <p className="text-sm mt-2 opacity-70">
-          (With a little help from a creative AI)
-        </p>
       </div>
     </footer>
   );
