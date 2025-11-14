@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --font-inter: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: #f5f5f4; /* Tailwind 'stone-100' */
+  color: #000;
+}
+
+/* The key Neo-Brutalist hard shadow effect */
+.neo-shadow {
+  box-shadow: 6px 6px 0px rgba(0, 0, 0, 1);
+}
+
+.neo-shadow-sm {
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 1);
+}
+
+/* Interactive "pop" effect on hover for cards and buttons */
+.neo-interactive {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.neo-interactive:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 1);
+}
+
+.neo-interactive-sm:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px rgba(0, 0, 0, 1);
+}
+
+/* Navigation button active state */
+.nav-link:hover {
+  background-color: #e5e7eb; /* Tailwind 'gray-200' */
+}
+
+/* --- Scroll Animation --- */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  will-change: opacity, transform;
+}
+
+.animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- Marquee (Skills) --- */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-inner {
+  display: flex;
+  animation: scroll 30s linear infinite;
+}
+
+.marquee-item {
+  flex-shrink: 0;
+  padding: 0 1rem;
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+}
+
+/* Skill tags */
+.skill-tag {
+  background-color: #f3f4f6; /* gray-100 */
+  border: 2px solid #000;
+  border-radius: 9999px; /* rounded-full */
+  padding: 4px 12px; /* px-3 py-1 */
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 600; /* font-semibold */
+}
